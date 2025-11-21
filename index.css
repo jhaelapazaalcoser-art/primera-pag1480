@@ -1,0 +1,107 @@
+/* 🌸 Animación de flotación */
+@keyframes flotar {
+    0% { transform: translateY(0); }
+    50% { transform: translateY(-8px); }
+    100% { transform: translateY(0); }
+}
+
+/* 💗 Animación de latido kawaii */
+@keyframes latido {
+    0% { transform: scale(1); }
+    40% { transform: scale(1.05); }
+    70% { transform: scale(0.97); }
+    100% { transform: scale(1); }
+}
+
+/* ✨ Animación de brillo pastel */
+@keyframes brillo {
+    0% { box-shadow: 0 0 8px #ffcceb; }
+    50% { box-shadow: 0 0 18px #ff99d9; }
+    100% { box-shadow: 0 0 8px #ffcceb; }
+}
+
+/* 🎀 Animación de fondo suave */
+@keyframes nubesCute {
+    0% { background-position: 0 0; }
+    100% { background-position: 200% 200%; }
+}
+
+body {
+    font-family: "Comic Sans MS", Arial;
+    background: #ffe6f7;
+    text-align: center;
+
+    /* Fondo animado */
+    background-image: radial-gradient(circle, #fff0fa 10%, #ffe6f7 60%);
+    animation: nubesCute 10s linear infinite;
+}
+
+/* Encabezado kawaii */
+header {
+    background: #ffb3d9;
+    color: #fff;
+    padding: 25px;
+    border-bottom: 5px solid #ff99cc;
+    box-shadow: 0px 4px 10px #ffbde0;
+
+    /* ✨ Efecto brilloso */
+    animation: brillo 3s ease-in-out infinite;
+}
+
+/* Botón estilo cute */
+.btn-carrito {
+    padding: 12px 25px;
+    background: #fff;
+    color: #ff69b4;
+    border-radius: 20px;
+    text-decoration: none;
+    font-weight: bold;
+    border: 2px dashed #ff99cc;
+    transition: 0.3s;
+
+    /* 💖 Latido suave */
+    animation: latido 2.2s infinite;
+}
+
+.btn-carrito:hover {
+    background: #ffe6f2;
+    transform: scale(1.15) rotate(2deg);
+    box-shadow: 0px 5px 12px #ff9ecd;
+}
+
+/* Contenedor */
+.productos-container {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    margin-top: 40px;
+    animation: flotar 4s ease-in-out infinite; /* 🫧 Flotando */
+}
+
+/* Tarjetas estilo kawaii */
+.card {
+    background: #ffffff;
+    width: 200px;
+    padding: 20px;
+    border-radius: 20px;
+    box-shadow: 0px 0px 15px #ffbde075;
+    border: 3px solid #ffd6ea;
+    transition: 0.3s;
+
+    /* ✨ Flotar + brillo suave */
+    animation: flotar 5s ease-in-out infinite alternate;
+}
+
+.card:hover {
+    transform: translateY(-8px) rotate(1.5deg) scale(1.05);
+    animation: brillo 1.5s infinite;
+}
+
+/* Imágenes redondeadas */
+.card img {
+    width: 100%;
+    border-radius: 15px;
+
+    /* 🌸 Suave flotación */
+    animation: flotar 3.5s ease-in-out infinite;
+}

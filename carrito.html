@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Carrito de Compras</title>
+    <link rel="stylesheet" href="carrito.css">
+    <script src="carritoservice1.js" defer></script>
+    <script src="carrito.js" defer></script>
+</head>
+<body>
+
+<header>
+    <h1>🛒 Carrito de Compras</h1>
+    <a href="index.html" class="btn-volver">← Volver</a>
+</header>
+
+<section class="carrito-container">
+    <table>
+        <thead>
+            <tr>
+                <th>Producto</th>
+                <th>Precio</th>
+                <th>Cantidad</th>
+                <th>Total</th>
+                <th>Acciones</th>
+            </tr>
+        </thead>
+
+        <tbody id="carrito-body"></tbody>
+    </table>
+
+    <h2 id="totalFinal">Total Final: $0</h2>
+</section>
+
+</body>
+</html>

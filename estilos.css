@@ -1,0 +1,56 @@
+/* Animación de flotación */
+@keyframes flotar {
+    0% { transform: translateY(0); }
+    50% { transform: translateY(-6px); }
+    100% { transform: translateY(0); }
+}
+
+/* Animación de brillo */
+@keyframes brillo {
+    0% { box-shadow: 0 0 5px #ffbde0; }
+    50% { box-shadow: 0 0 15px #ff8ecf; }
+    100% { box-shadow: 0 0 5px #ffbde0; }
+}
+
+/* Animación de latido */
+@keyframes latido {
+    0% { transform: scale(1); }
+    40% { transform: scale(1.08); }
+    70% { transform: scale(0.97); }
+    100% { transform: scale(1); }
+}
+
+h1 {
+    font-size: 32px;
+    color: #ff69b4;
+    text-shadow: 2px 2px #ffd6e8;
+    font-family: "Comic Sans MS", Arial, sans-serif;
+
+    /* Animación suave y kawaii */
+    animation: flotar 3s ease-in-out infinite;
+}
+
+/* Botón kawaii con animaciones */
+button {
+    background: #ffb3d9;
+    color: #ffffff;
+    border: 2px solid #ffcce6;
+    padding: 12px 18px;
+    border-radius: 20px;
+    cursor: pointer;
+    font-weight: bold;
+    box-shadow: 0px 3px 8px #ffbde0;
+    transition: 0.3s ease;
+
+    /* Hace un pequeño latido kawaii */
+    animation: latido 2s infinite;
+}
+
+button:hover {
+    background: #ffcce6;
+    transform: scale(1.12) rotate(2deg);
+    box-shadow: 0px 5px 12px #ff9ecd;
+
+    /* Brillito kawaii al pasar el mouse */
+    animation: brillo 1s infinite;
+}
